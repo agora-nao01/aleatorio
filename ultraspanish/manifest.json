@@ -1,0 +1,16 @@
+{
+  "id": "UltraSpanish",
+  "name": "UltraSpanish 2.0 Climax - Traducción al español",
+  "version": "2.0",
+  "author": "Community translation",
+  "language": "es-419",
+  "status": "translation_only",
+  "requires": "ULTRAKILL Android ModLoader with Lua IL2CPP hooks",
+  "features": [
+    "Traducción de interfaz mediante coincidencias exactas",
+    "Traducción de subtítulos conocidos",
+    "Conserva textos desconocidos sin modificarlos"
+  ],
+  "limits": "Traduce únicamente las cadenas incluidas en los diccionarios. No traduce texturas, imágenes, doblaje ni cadenas que no estén incluidas.",
+  "notes": "Adaptación del paquete turco proporcionado por el usuario. Requiere probarse en la versión de juego y cargador correspondientes."
+}
